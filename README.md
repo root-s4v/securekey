@@ -53,7 +53,7 @@ The application will open in your default web browser. You will see three main t
 
 ## Security Overview
 
-SecureKey Messenger uses the Curve25519 (X25519) algorithm for public key cryptography, implemented via the PyNaCl library. This ensures modern and robust security for your messages. 
+SecureKey uses the Curve25519 (X25519) algorithm for public key cryptography, implemented via the PyNaCl library. This ensures modern and robust security for your messages. 
 
 Please remember that the security of your messages depends entirely on keeping your private key secret. If you lose your private key, you will not be able to decrypt any messages sent to you. If someone else gains access to your private key, they can read your messages.
 
