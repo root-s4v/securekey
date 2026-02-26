@@ -1,6 +1,6 @@
-# SecureKey Messenger
+# SecureKey
 
-SecureKey Messenger is a simple and secure public key encrypted messaging application built with Streamlit and PyNaCl. It allows users to generate cryptographic keypairs, encrypt messages for specific recipients, and decrypt messages intended for them. All encryption and decryption happen locally in your browser.
+SecureKey is a simple and secure public key encrypted messaging application built with Streamlit and PyNaCl. It allows users to generate cryptographic keypairs, encrypt messages for specific recipients, and decrypt messages intended for them. All encryption and decryption happen locally in your browser.
 
 ## Features
 
