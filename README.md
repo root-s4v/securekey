@@ -41,7 +41,7 @@ The application will open in your default web browser. You will see three main t
 * Once generated, download your private key and keep it safe. Do not share it with anyone.
 * Share your public key with others so they can send you encrypted messages. You can copy the text or show them the QR code.
 
-### 2. Encrypt and Send Message
+### 2. Encrypt and Send Messages
 * Paste the recipient's public key into the designated field.
 * Type your message.
 * Click to encrypt the message. You can then download the resulting `encrypted_message.json` file and send it to the recipient via email, file share, or any other method.
